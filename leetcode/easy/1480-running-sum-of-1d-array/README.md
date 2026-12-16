@@ -47,8 +47,8 @@ Output: [3,4,6,16,17]
 
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 11.6 MB (beats 88.65%)  
-**Submitted:** 2026-12-16T06:58:30.801Z  
+**Memory:** 12 MB (beats 5.48%)  
+**Submitted:** 2026-12-16T07:01:23.115Z  
 
 ```c
 int* runningSum(int* nums, int numsSize, int* returnSize) {
